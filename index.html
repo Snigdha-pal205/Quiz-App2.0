@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizNova</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">QuizNova</div>
+
+        <nav>
+            <p>Project by Team Pookie</p>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <!-- HOME PAGE -->
+        <div class="front-page" id="home-page">
+
+            <div class="brand">
+                <h1>QuizNova</h1>
+
+                <p>
+                    Challenge your brain before your brain challenges you.
+                </p>
+
+                <p class="tagline">
+                    Guess Less • Think More • Learn More
+                </p>
+            </div>
+
+            <button id="start">Start Quiz</button>
+
+        </div>
+
+        <!-- QUIZ PAGE -->
+        <div id="quiz-page">
+
+            <div class="top-bar">
+
+                <span id="quesNo"></span>
+
+                <div id="timer">15</div>
+
+            </div>
+
+            <div class="progress">
+                <div
+                    class="progress-fill"
+                    id="progressFill"
+                ></div>
+            </div>
+
+            <div class="question-card">
+                <h3 id="question"></h3>
+            </div>
+
+            <div id="ansBox"></div>
+
+            <button id="nextBtn" class="next">
+                Next Question →
+            </button>
+
+        </div>
+
+        <!-- RESULT PAGE -->
+        <div class="result" id="last">
+
+            <div class="result-icon">
+                🏆
+            </div>
+
+            <h2 class="completed">
+                Quiz Completed
+            </h2>
+
+            <div class="score-circle">
+                <span id="marks"></span>
+            </div>
+
+            <p class="score-text">
+                Score out of
+                <span id="totalScore">10</span>
+            </p>
+
+            <div class="motivate">
+
+                <h3>Excellent Work!</h3>
+
+                <p>
+                    Keep practicing JavaScript and level up your skills 🚀
+                </p>
+
+            </div>
+
+            <button id="retest">
+                🔄 Restart Quiz
+            </button>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 QuizNova. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
